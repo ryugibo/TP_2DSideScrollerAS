@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.5",
+	"EngineAssociation": "5.8.4-Angelscript",
 	"Category": "",
 	"Description": "",
 	"Plugins": [
@@ -14,6 +14,10 @@
 		{
 			"Name": "OpenImageDenoise",
 			"Enabled": false
+		},
+		{
+			"Name": "AngelscriptEnhancedInput",
+			"Enabled": true
 		}
 	]
 }
